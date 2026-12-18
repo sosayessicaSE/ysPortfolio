@@ -10,7 +10,7 @@ const Contact = () => {
 
   const channels = [
     { label: t("ui.email"), value: "ysosamaitia@gmail.com", href: "mailto:ysosamaitia@gmail.com" },
-    { label: t("ui.whatsapp"), value: "+598 98 418 611", href: "https://wa.me/59898418611", external: true },
+    { label: t("ui.whatsapp"), value: "+55 54 99704-0128", href: "https://wa.me/5554997040128", external: true },
     { label: t("ui.linkedin"), value: "in/-jessica-sosa-", href: "https://www.linkedin.com/in/-jessica-sosa-", external: true },
     { label: t("ui.github"), value: "sosayessicase", href: "https://github.com/sosayessicase", external: true },
   ];
