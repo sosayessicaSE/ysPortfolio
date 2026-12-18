@@ -44,10 +44,6 @@ import splitsquid5 from "../images/projects/splitsquid5.png";
 import sunrise1 from "../images/projects/sunrise1.png";
 import sunrise2 from "../images/projects/sunrise2.png";
 import sunrise3 from "../images/projects/sunrise3.png";
-import venus1 from "../images/projects/venus1.png";
-import venus2 from "../images/projects/venus2.png";
-import venus3 from "../images/projects/venus3.png";
-import venus4 from "../images/projects/venus4.png";
 import websitesprint1 from "../images/projects/websitesprint1.png";
 import websitesprint2 from "../images/projects/websitesprint2.png";
 import websitesprint3 from "../images/projects/websitesprint3.png";
@@ -80,7 +76,6 @@ export const PROJECTS = [
   { key: "onix", images: [onixSite1, onixSite2, onixSite3], year: "2026", url: ONIX_URL, stack: ["Next.js", "React", "TypeScript", "Vercel"] },
   { key: "lavanderiadaserras", titleOverride: "Das Serras", images: [ds1, ds2, ds3, ds4], year: "2025", url: "https://www.lavanderiadaserras.com/", stack: ["React", "Node.js"] },
   { key: "codingBot", images: [cb1], year: "2024", stack: ["React", "Python"] },
-  { key: "venusSd", images: [venus1, venus2, venus3, venus4], year: "2022", url: "https://sosayessicase.github.io/Servicios-Digitales/", stack: ["HTML", "CSS", "JavaScript"] },
   { key: "qatarCollection", images: [figuritas1, figuritas2, figuritas3, figuritas4, figuritas5], year: "2022", url: "https://coleccionqatar.onrender.com/", stack: ["JavaScript", "CSS"] },
 ];
 

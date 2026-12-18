@@ -19,7 +19,6 @@ const MORE_KEYS = [
   "lavanderiadaserras",
   "dreamDoctor",
   "sunrise",
-  "venusSd",
 ];
 
 const Design = () => {
