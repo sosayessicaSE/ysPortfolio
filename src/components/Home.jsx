@@ -69,7 +69,7 @@ const Home = () => {
             </div>
             <dl className="hero__facts">
               <div>
-                <dt>5+</dt>
+                <dt>7+</dt>
                 <dd>{t("ui.yearsExp")}</dd>
               </div>
               <div>

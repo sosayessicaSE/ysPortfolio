@@ -1,14 +1,14 @@
 import { useTranslation } from "react-i18next";
 import { FiArrowRight, FiCode, FiCpu, FiLayers, FiUsers } from "react-icons/fi";
 import { Link } from "react-router-dom";
-import portrait from "../images/profile3.jpeg";
+import portrait from "../images/portrait.webp";
 import "../views/AboutMe.css";
 
 const AboutMe = () => {
   const { t } = useTranslation();
 
   const stats = [
-    { value: "5+", label: t("aboutMe.stats.yearsExperience") },
+    { value: "7+", label: t("aboutMe.stats.yearsExperience") },
     { value: "30+", label: t("aboutMe.stats.projectsCompleted") },
     { value: "300+", label: t("aboutMe.stats.happyClients") },
   ];

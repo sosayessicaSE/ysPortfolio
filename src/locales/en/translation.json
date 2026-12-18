@@ -264,7 +264,7 @@
     "aboutMe": {
         "title": "About Me",
         "fullStackDeveloper": "Full Stack Developer",
-        "description": "With over 5 years of experience in software engineering.",
+        "description": "With over 7 years of experience in software engineering.",
         "description2": "I specialize in building modern, pixel-perfect frontend applications and integrating AI-powered features that improve user experience and business outcomes.",
         "journey": "My work combines strong frontend engineering with applied AI, turning complex requirements into intuitive, high-performance digital products.",
         "journey2": "Today, I focus on creating scalable web experiences, collaborating across teams, and delivering practical AI solutions aligned with product goals.",
@@ -277,7 +277,7 @@
         "skills": {
             "fullStackDev": "Full Stack Developer",
             "softwareEngineer": "Software Engineer",
-            "years": "5+ Years"
+            "years": "7+ Years"
         },
         "stats": {
             "yearsExperience": "Years Experience",
@@ -302,7 +302,7 @@
                 "description": "Teaching and mentoring aspiring developers to achieve their career goals in tech."
             },
             "heading": "What I Can Do To Help Build Your Product",
-            "text": "With over 5 years of experience in software engineering, I specialize in creating scalable solutions that drive business growth. From web applications to technical consulting, I bring expertise and dedication to every project.",
+            "text": "With over 7 years of experience in software engineering, I specialize in creating scalable solutions that drive business growth. From web applications to technical consulting, I bring expertise and dedication to every project.",
             "profileRole": "Senior Software Engineer",
             "projectsDelivered": "Projects Delivered",
             "clientSatisfaction": "Client Satisfaction"
